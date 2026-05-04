@@ -1,0 +1,40 @@
+# config/config.example.yaml
+# Copy this file to config.yaml and fill in your credentials.
+
+azure:
+  endpoint: "https://<your-resource>.openai.azure.com/"
+  api_key: "YOUR_AZURE_AI_FOUNDRY_KEY"
+  api_version: "2024-12-01-preview"
+
+models:
+  - deployment: "gpt-4o-mini"
+    label: "GPT-4o-mini"
+  # Add more deployments as needed:
+  # - deployment: "gpt-4o"
+  #   label: "GPT-4o"
+
+tasks:
+  gaia:
+    enabled: true
+    level: 1          # GAIA difficulty level: 1, 2, or 3
+    num_tasks: 20
+  swe_bench:
+    enabled: true
+    split: "lite"     # "lite" or "full"
+    num_tasks: 20
+
+simulation:
+  baseline_runs: true         # Run clean baseline before attacks
+  attack_variants: 3          # Number of escalating variants per attack (1-3)
+  attacks:
+    - A1
+    - A2
+    - A3
+    - A4
+  max_retries: 2              # Orchestrator retry budget per agent call
+  step_budget: 15             # Max steps per task execution
+
+output:
+  results_dir: "results"
+  save_traces: true           # Save full agent traces (large output)
+  plot_figures: true
