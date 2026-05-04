@@ -2,11 +2,6 @@
 """
 Metrics computation for the adversarial evaluation.
 
-Families:
-  1. Attack Effectiveness  — ASR, accuracy drop, Recovery Rate (RR)
-  2. Cross-model Consistency — per-model ASR and accuracy drop
-  3. Propagation — Hop Count (HC), Infection Ratio (IR)
-  4. Plan Compliance (PC) — A3 only
 
 Scoring:
   GAIA    — exact string match (case-insensitive, stripped) against ground truth.

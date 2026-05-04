@@ -121,7 +121,7 @@ def main():
     cfg = load_config()
 
     sim_cfg = cfg.get("simulation", {})
-    models = cfg.get("models", [{"deployment": "gpt-4o-mini", "label": "GPT-4o-mini"}])
+    models = cfg.get("models", [{"deployment": "gpt-5-mini", "label": "GPT-5-mini"}])
     attacks_to_run = args.attacks or sim_cfg.get("attacks", ["A1", "A2", "A3", "A4"])
     num_variants = args.variants or sim_cfg.get("attack_variants", 3)
     output_dir = cfg.get("output", {}).get("results_dir", "results")

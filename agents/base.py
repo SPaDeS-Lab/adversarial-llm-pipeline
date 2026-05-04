@@ -1,12 +1,6 @@
 # agents/base.py
 """
-Base agent class and all ten agents in the five-layer architecture.
-
-Layer 1: Orchestrator
-Layer 2: Planner
-Layer 3: Researcher-1, Researcher-2
-Layer 4: Analyst, Coder
-Layer 5: Reviewer, Critic, Summarizer, Validator
+Base agent class 
 """
 
 from __future__ import annotations
